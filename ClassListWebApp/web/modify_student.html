@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Modify Student Page</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Modify Student</h1>
+        
+        <p>
+            Enter the student number of the student who's surname you want to modify below:
+        </p>
+        
+        <form action="ControlServlet.do" method="post">
+            <table>
+                <tr>
+                    <td>Student Number:</td>
+                    <td><input type="text" name="studNum" required=""/></td>
+                    <td><input type="text" name="op" value="modify" hidden=""/></td>
+                </tr>
+                <tr>
+                    <td>New Surname:</td>
+                    <td><input type='text' name='surname' required=''/> </td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><input type="submit" value="MODIFY"/></td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>
